@@ -1,5 +1,5 @@
 {
-  "actualizado": "1/12/2026, 2:03:09 a. m.",
+  "actualizado": "2/12/2026, 12:58:10 a. m.",
   "fuentes": {
     "cesiones": {
       "revisados": 12,
@@ -7,19 +7,19 @@
     },
     "usados": {
       "revisados": 36,
-      "coincidencias": 1
+      "coincidencias": 0
     },
     "nuevos": {
       "revisados": 36,
-      "coincidencias": 13
+      "coincidencias": 11
     },
     "Constructora Bolívar": {
       "revisados": 4,
       "coincidencias": 1
     },
     "Marval": {
-      "revisados": 18,
-      "coincidencias": 1
+      "revisados": 19,
+      "coincidencias": 2
     },
     "Ingeurbe": {
       "revisados": 18,
@@ -34,22 +34,58 @@
       "coincidencias": 1
     }
   },
-  "nuevas": [],
+  "nuevas": [
+    "auto-tu360-bosa-la-paz",
+    "auto-tu360-pomelo-hacienda-el-bosque",
+    "auto-marval-palermo-apartamentos"
+  ],
   "items": [
     {
-      "id": "auto-tu360-apartamento-en-venta-en-bogota-dc-tibabuyes-universal-tu360inmobiliario-dmp877-3",
-      "tipo": "usado",
-      "nombre": "Apartamento en tibabuyes universal",
-      "constructora": "Tu360inmobiliario",
-      "zona": "tibabuyes universal",
-      "area": 42.3,
-      "precio": 200000000,
-      "fechaPub": "2026-11-26",
+      "id": "auto-tu360-bosa-la-paz",
+      "tipo": "nuevo",
+      "nombre": "Bosa la paz",
+      "constructora": "Julio cesar guerrero arquitectura ltda",
+      "zona": "Bogotá",
+      "area": 48.4,
+      "precio": 174000000,
+      "fechaPub": "2026-12-02",
       "fuente": "Tu360 Bancolombia (robot)",
-      "url": "https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-tibabuyes-universal-tu360inmobiliario-dmp877-3/p",
-      "subsidios": "Usado: crédito/leasing, cesantías, ahorro",
-      "nota": "2 habitaciones.",
-      "detectado": "2026-11-26"
+      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-bosa-la-paz/p",
+      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
+      "nota": "Desde 48.4 m² y desde $174.000.000.",
+      "detectado": "2026-12-02"
+    },
+    {
+      "id": "auto-tu360-pomelo-hacienda-el-bosque",
+      "tipo": "nuevo",
+      "nombre": "Pomelo hacienda el bosque",
+      "constructora": "Amarilo sas",
+      "zona": "Bogotá",
+      "area": 44,
+      "precio": 230700000,
+      "fechaPub": "2026-12-02",
+      "fuente": "Tu360 Bancolombia (robot)",
+      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-pomelo-hacienda-el-bosque/p",
+      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
+      "nota": "Desde 44 m² y desde $230.700.000.",
+      "direccion": "Cl. 235 #52-50",
+      "detectado": "2026-12-02"
+    },
+    {
+      "id": "auto-marval-palermo-apartamentos",
+      "tipo": "nuevo",
+      "nombre": "Constructora Marval Colombia | Vivienda nueva",
+      "constructora": "Marval",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 35.79,
+      "precio": 37000000,
+      "fechaPub": "2026-12-02",
+      "fuente": "Marval (robot)",
+      "url": "https://proyectos.marval.com.co/palermo-apartamentos",
+      "subsidios": "Precio en rango VIS: confirmar",
+      "nota": "Desde 35.79 m² y $37.000.000.",
+      "detectado": "2026-12-02"
     },
     {
       "id": "auto-tu360-rosa-violeta-ciudad-rosales",
@@ -58,74 +94,12 @@
       "constructora": "Constructora bolivar bogotá sa",
       "zona": "Bogotá",
       "area": 41,
-      "precio": 231182000,
+      "precio": 231190000,
       "fechaPub": "2026-11-22",
       "fuente": "Tu360 Bancolombia (robot)",
       "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-rosa-violeta-ciudad-rosales/p",
       "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
-      "nota": "Desde 41 m² y desde $231.182.000.",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-tu360-colina-reservado-club-house",
-      "tipo": "nuevo",
-      "nombre": "Colina reservado club house",
-      "constructora": "Construcciones buen vivir sa",
-      "zona": "Bogotá",
-      "area": 36,
-      "precio": 246000000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Tu360 Bancolombia (robot)",
-      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-colina-reservado-club-house/p",
-      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
-      "nota": "Desde 36 m² y desde $246.000.000.",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-tu360-prisma",
-      "tipo": "nuevo",
-      "nombre": "Prisma proyecto",
-      "constructora": "Constructora colpatria sa",
-      "zona": "Bogotá",
-      "area": 30.1,
-      "precio": 195000000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Tu360 Bancolombia (robot)",
-      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-prisma/p",
-      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
-      "nota": "Desde 30.1 m² y desde $195.000.000.",
-      "direccion": "CALLE 15 Sur # 26 - 57",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-tu360-estacion-fontibon",
-      "tipo": "nuevo",
-      "nombre": "Estacion fontibon",
-      "constructora": "Constructora las galias s a",
-      "zona": "Bogotá",
-      "area": 46,
-      "precio": 234878000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Tu360 Bancolombia (robot)",
-      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-estacion-fontibon/p",
-      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
-      "nota": "Desde 46 m² y desde $234.878.000.",
-      "direccion": "Cra. 135 #17-98",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-tu360-senderos-de-fontibon",
-      "tipo": "nuevo",
-      "nombre": "Senderos de fontibon",
-      "constructora": "Constructora bolivar bogotá sa",
-      "zona": "Bogotá",
-      "area": 36,
-      "precio": 243080000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Tu360 Bancolombia (robot)",
-      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-senderos-de-fontibon/p",
-      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
-      "nota": "Desde 36 m² y desde $243.080.000.",
+      "nota": "Desde 41 m² y desde $231.190.000.",
       "detectado": "2026-11-22"
     },
     {
@@ -426,6 +400,88 @@
       "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
       "nota": "VIS. Desde 42.02 m² y $245.000.000.",
       "detectado": "2026-11-22"
+    },
+    {
+      "id": "auto-tu360-apartamento-en-venta-en-bogota-dc-tibabuyes-universal-tu360inmobiliario-dmp877-3",
+      "tipo": "usado",
+      "nombre": "Apartamento en tibabuyes universal",
+      "constructora": "Tu360inmobiliario",
+      "zona": "tibabuyes universal",
+      "area": 42.3,
+      "precio": 200000000,
+      "fechaPub": "2026-11-26",
+      "fuente": "Tu360 Bancolombia (robot)",
+      "url": "https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-tibabuyes-universal-tu360inmobiliario-dmp877-3/p",
+      "subsidios": "Usado: crédito/leasing, cesantías, ahorro",
+      "nota": "2 habitaciones.",
+      "detectado": "2026-11-26",
+      "vigente": false
+    },
+    {
+      "id": "auto-tu360-colina-reservado-club-house",
+      "tipo": "nuevo",
+      "nombre": "Colina reservado club house",
+      "constructora": "Construcciones buen vivir sa",
+      "zona": "Bogotá",
+      "area": 36,
+      "precio": 246000000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Tu360 Bancolombia (robot)",
+      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-colina-reservado-club-house/p",
+      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
+      "nota": "Desde 36 m² y desde $246.000.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
+      "id": "auto-tu360-prisma",
+      "tipo": "nuevo",
+      "nombre": "Prisma proyecto",
+      "constructora": "Constructora colpatria sa",
+      "zona": "Bogotá",
+      "area": 30.1,
+      "precio": 195000000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Tu360 Bancolombia (robot)",
+      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-prisma/p",
+      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
+      "nota": "Desde 30.1 m² y desde $195.000.000.",
+      "direccion": "CALLE 15 Sur # 26 - 57",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
+      "id": "auto-tu360-estacion-fontibon",
+      "tipo": "nuevo",
+      "nombre": "Estacion fontibon",
+      "constructora": "Constructora las galias s a",
+      "zona": "Bogotá",
+      "area": 46,
+      "precio": 234878000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Tu360 Bancolombia (robot)",
+      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-estacion-fontibon/p",
+      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
+      "nota": "Desde 46 m² y desde $234.878.000.",
+      "direccion": "Cra. 135 #17-98",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
+      "id": "auto-tu360-senderos-de-fontibon",
+      "tipo": "nuevo",
+      "nombre": "Senderos de fontibon",
+      "constructora": "Constructora bolivar bogotá sa",
+      "zona": "Bogotá",
+      "area": 36,
+      "precio": 243080000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Tu360 Bancolombia (robot)",
+      "url": "https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-senderos-de-fontibon/p",
+      "subsidios": "Precio en rango VIS: confirmar subsidio distrital y caja",
+      "nota": "Desde 36 m² y desde $243.080.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
     },
     {
       "id": "auto-tu360-to-en-venta-en-bogota-dc-compartir-ar-soluciones-inmobiliarias-sas-60676069512-3",
