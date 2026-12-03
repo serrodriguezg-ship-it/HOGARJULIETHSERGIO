@@ -1,6 +1,6 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **2/12/2026, 12:58:10 a. m.** (hora de Bogotá).
+Última revisión del robot: **3/12/2026, 2:39:24 a. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
@@ -13,13 +13,7 @@
 | Cusezar | 26 | 5 |
 | Artis Urbano | 5 | 1 |
 
-## Nuevas en esta revisión (3)
-
-| Detectado | Tipo | Anuncio | Zona | Área | Precio | |
-|---|---|---|---|---|---|---|
-| 2026-12-02 | Nuevo | [Bosa la paz](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-bosa-la-paz/p) | Bogotá | 48.4 m² | $174.000.000 | |
-| 2026-12-02 | Nuevo | [Pomelo hacienda el bosque](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-pomelo-hacienda-el-bosque/p) | Bogotá | 44 m² | $230.700.000 | |
-| 2026-12-02 | Nuevo | [Constructora Marval Colombia | Vivienda nueva](https://proyectos.marval.com.co/palermo-apartamentos) | Bogotá | 35.79 m² | $37.000.000 | |
+## Sin coincidencias nuevas en esta revisión
 
 ## Todas las coincidencias
 
