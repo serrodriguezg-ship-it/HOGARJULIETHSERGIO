@@ -1,6 +1,6 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **3/12/2026, 2:39:24 a. m.** (hora de Bogotá).
+Última revisión del robot: **4/12/2026, 1:57:44 a. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
@@ -8,7 +8,7 @@
 | usados | 36 | 0 |
 | nuevos | 36 | 11 |
 | Constructora Bolívar | 4 | 1 |
-| Marval | 19 | 2 |
+| Marval | 18 | 1 |
 | Ingeurbe | 18 | 3 |
 | Cusezar | 26 | 5 |
 | Artis Urbano | 5 | 1 |
@@ -21,7 +21,6 @@
 |---|---|---|---|---|---|---|
 | 2026-12-02 | Nuevo | [Bosa la paz](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-bosa-la-paz/p) | Bogotá | 48.4 m² | $174.000.000 | |
 | 2026-12-02 | Nuevo | [Pomelo hacienda el bosque](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-pomelo-hacienda-el-bosque/p) | Bogotá | 44 m² | $230.700.000 | |
-| 2026-12-02 | Nuevo | [Constructora Marval Colombia | Vivienda nueva](https://proyectos.marval.com.co/palermo-apartamentos) | Bogotá | 35.79 m² | $37.000.000 | |
 | 2026-11-22 | Nuevo | [Rosa violeta ciudad rosales](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-rosa-violeta-ciudad-rosales/p) | Bogotá | 41 m² | $231.190.000 | |
 | 2026-11-22 | Nuevo | [Turin](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-turin/p) | Bogotá | 46.3 m² | $255.000.000 | |
 | 2026-11-22 | Nuevo | [San gabriel](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-san-gabriel/p) | Bogotá | 36 m² | $248.000.000 | |
@@ -42,6 +41,7 @@
 | 2026-11-22 | Nuevo | [La Gratitud Iv](https://cusezar.com/proyectos/con-subsidio/la-gratitud-iv) | Bogotá | 44 m² | $231.000.000 | |
 | 2026-11-22 | Nuevo | [La Gratitud Ii](https://cusezar.com/proyectos/con-subsidio/la-gratitud-ii) | Bogotá | 41 m² | $215.300.000 | |
 | 2026-11-22 | Nuevo | [Arboré](https://www.artisurbano.com/proyectos/ver/2/arbore) | Bogotá | 42.02 m² | $245.000.000 | |
+| 2026-12-02 | Nuevo | [Constructora Marval Colombia | Vivienda nueva](https://proyectos.marval.com.co/palermo-apartamentos) | Bogotá | 35.79 m² | $37.000.000 | ya no aparece |
 | 2026-11-26 | Usado | [Apartamento en tibabuyes universal](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-tibabuyes-universal-tu360inmobiliario-dmp877-3/p) | tibabuyes universal | 42.3 m² | $200.000.000 | ya no aparece |
 | 2026-11-22 | Nuevo | [Colina reservado club house](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-colina-reservado-club-house/p) | Bogotá | 36 m² | $246.000.000 | ya no aparece |
 | 2026-11-22 | Nuevo | [Prisma proyecto](https://inmobiliariotu360.bancolombia.com/proyecto-prisma/p) | Bogotá | 30.1 m² | $195.000.000 | ya no aparece |
