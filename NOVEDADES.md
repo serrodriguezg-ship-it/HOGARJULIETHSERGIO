@@ -1,6 +1,6 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **4/12/2026, 12:09:24 p. m.** (hora de Bogotá).
+Última revisión del robot: **4/12/2026, 8:06:34 p. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
@@ -10,7 +10,7 @@
 | Constructora Bolívar | 4 | 1 |
 | Marval | 18 | 1 |
 | Ingeurbe | 18 | 3 |
-| Cusezar | 26 | 5 |
+| Cusezar | 25 | 5 |
 | Artis Urbano | 5 | 1 |
 
 ## Sin coincidencias nuevas en esta revisión
