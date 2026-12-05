@@ -1,6 +1,6 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **5/12/2026, 5:54:40 a. m.** (hora de Bogotá).
+Última revisión del robot: **5/12/2026, 3:40:47 p. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
@@ -11,7 +11,7 @@
 | Marval | 18 | 1 |
 | Ingeurbe | 18 | 3 |
 | Cusezar | 25 | 5 |
-| Artis Urbano | 3 | 1 |
+| Artis Urbano | 5 | 1 |
 
 ## Sin coincidencias nuevas en esta revisión
 
