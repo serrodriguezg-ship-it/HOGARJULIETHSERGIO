@@ -1,6 +1,6 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **6/12/2026, 8:41:53 a. m.** (hora de Bogotá).
+Última revisión del robot: **6/12/2026, 5:01:13 p. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
