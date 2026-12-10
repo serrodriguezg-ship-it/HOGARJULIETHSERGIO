@@ -1,5 +1,5 @@
 {
-  "actualizado": "9/12/2026, 4:15:29 p. m.",
+  "actualizado": "10/12/2026, 5:33:13 a. m.",
   "fuentes": {
     "cesiones": {
       "revisados": 12,
@@ -19,7 +19,7 @@
     },
     "Marval": {
       "revisados": 18,
-      "coincidencias": 1
+      "coincidencias": 2
     },
     "Ingeurbe": {
       "revisados": 18,
@@ -34,8 +34,26 @@
       "coincidencias": 1
     }
   },
-  "nuevas": [],
+  "nuevas": [
+    "auto-marval-soho-one"
+  ],
   "items": [
+    {
+      "id": "auto-marval-soho-one",
+      "tipo": "nuevo",
+      "nombre": "Constructora Marval Colombia | Vivienda nueva",
+      "constructora": "Marval",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 35.79,
+      "precio": 37000000,
+      "fechaPub": "2026-12-10",
+      "fuente": "Marval (robot)",
+      "url": "https://proyectos.marval.com.co/soho-one",
+      "subsidios": "Precio en rango VIS: confirmar",
+      "nota": "Desde 35.79 m² y $37.000.000.",
+      "detectado": "2026-12-10"
+    },
     {
       "id": "auto-tu360-bosa-la-paz",
       "tipo": "nuevo",
