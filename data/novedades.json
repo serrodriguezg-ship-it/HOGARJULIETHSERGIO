@@ -1,9 +1,8 @@
 {
-  "actualizado": "11/12/2026, 1:02:42 a. m.",
+  "actualizado": "11/12/2026, 6:47:21 p. m.",
   "fuentes": {
     "cesiones": {
-      "revisados": 12,
-      "coincidencias": 0
+      "error": "page.goto: Timeout 90000ms exceeded."
     },
     "usados": {
       "revisados": 36,
@@ -23,35 +22,19 @@
     },
     "Ingeurbe": {
       "revisados": 18,
-      "coincidencias": 3
+      "coincidencias": 0
     },
     "Cusezar": {
       "revisados": 25,
       "coincidencias": 5
     },
     "Artis Urbano": {
-      "revisados": 5,
+      "revisados": 0,
       "coincidencias": 0
     }
   },
   "nuevas": [],
   "items": [
-    {
-      "id": "auto-marval-soho-one",
-      "tipo": "nuevo",
-      "nombre": "Constructora Marval Colombia | Vivienda nueva",
-      "constructora": "Marval",
-      "zona": "Bogotá",
-      "direccion": "",
-      "area": 35.79,
-      "precio": 37000000,
-      "fechaPub": "2026-12-10",
-      "fuente": "Marval (robot)",
-      "url": "https://proyectos.marval.com.co/soho-one",
-      "subsidios": "Precio en rango VIS: confirmar",
-      "nota": "Desde 35.79 m² y $37.000.000.",
-      "detectado": "2026-12-10"
-    },
     {
       "id": "auto-tu360-bosa-la-paz",
       "tipo": "nuevo",
@@ -238,51 +221,19 @@
       "detectado": "2026-11-22"
     },
     {
-      "id": "auto-ingeurbe-vivienda-de-interes-social-en-bogota",
+      "id": "auto-marval-ciudad-la-salle-giverny",
       "tipo": "nuevo",
-      "nombre": "Centrik Park",
-      "constructora": "Ingeurbe",
+      "nombre": "Ciudad La Salle Giverny",
+      "constructora": "Marval",
       "zona": "Bogotá",
       "direccion": "",
-      "area": 30,
-      "precio": 255900000,
+      "area": 30.09,
+      "precio": 188941000,
       "fechaPub": "2026-11-22",
-      "fuente": "Ingeurbe (robot)",
-      "url": "https://ingeurbe.com/proyecto/vivienda-de-interes-social-en-bogota",
-      "subsidios": "Precio en rango VIS: confirmar",
-      "nota": "Desde 30 m² y $255.900.000.",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-ingeurbe-53-living",
-      "tipo": "nuevo",
-      "nombre": "53 Living: Apartaestudios cerca a la Calle 26, Bogotá",
-      "constructora": "Ingeurbe",
-      "zona": "Bogotá",
-      "direccion": "",
-      "area": 28,
-      "precio": 245600000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Ingeurbe (robot)",
-      "url": "https://ingeurbe.com/proyecto/53-living",
+      "fuente": "Marval (robot)",
+      "url": "https://proyectos.marval.com.co/ciudad-la-salle-giverny",
       "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
-      "nota": "VIS. Desde 28 m² y $245.600.000.",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-ingeurbe-centrik-park",
-      "tipo": "nuevo",
-      "nombre": "Centrik Park",
-      "constructora": "Ingeurbe",
-      "zona": "Bogotá",
-      "direccion": "",
-      "area": 30,
-      "precio": 255900000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Ingeurbe (robot)",
-      "url": "https://ingeurbe.com/proyecto/centrik-park",
-      "subsidios": "Precio en rango VIS: confirmar",
-      "nota": "Desde 30 m² y $255.900.000.",
+      "nota": "VIS. Desde 30.09 m² y $188.941.000.",
       "detectado": "2026-11-22"
     },
     {
@@ -366,19 +317,70 @@
       "detectado": "2026-11-22"
     },
     {
-      "id": "auto-marval-ciudad-la-salle-giverny",
+      "id": "auto-marval-soho-one",
       "tipo": "nuevo",
-      "nombre": "Ciudad La Salle Giverny",
+      "nombre": "Constructora Marval Colombia | Vivienda nueva",
       "constructora": "Marval",
       "zona": "Bogotá",
       "direccion": "",
-      "area": 30.09,
-      "precio": 188941000,
-      "fechaPub": "2026-11-22",
+      "area": 35.79,
+      "precio": 37000000,
+      "fechaPub": "2026-12-10",
       "fuente": "Marval (robot)",
-      "url": "https://proyectos.marval.com.co/ciudad-la-salle-giverny",
+      "url": "https://proyectos.marval.com.co/soho-one",
+      "subsidios": "Precio en rango VIS: confirmar",
+      "nota": "Desde 35.79 m² y $37.000.000.",
+      "detectado": "2026-12-10",
+      "vigente": false
+    },
+    {
+      "id": "auto-ingeurbe-vivienda-de-interes-social-en-bogota",
+      "tipo": "nuevo",
+      "nombre": "Centrik Park",
+      "constructora": "Ingeurbe",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 30,
+      "precio": 255900000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Ingeurbe (robot)",
+      "url": "https://ingeurbe.com/proyecto/vivienda-de-interes-social-en-bogota",
+      "subsidios": "Precio en rango VIS: confirmar",
+      "nota": "Desde 30 m² y $255.900.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
+      "id": "auto-ingeurbe-53-living",
+      "tipo": "nuevo",
+      "nombre": "53 Living: Apartaestudios cerca a la Calle 26, Bogotá",
+      "constructora": "Ingeurbe",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 28,
+      "precio": 245600000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Ingeurbe (robot)",
+      "url": "https://ingeurbe.com/proyecto/53-living",
       "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
-      "nota": "VIS. Desde 30.09 m² y $188.941.000.",
+      "nota": "VIS. Desde 28 m² y $245.600.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
+      "id": "auto-ingeurbe-centrik-park",
+      "tipo": "nuevo",
+      "nombre": "Centrik Park",
+      "constructora": "Ingeurbe",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 30,
+      "precio": 255900000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Ingeurbe (robot)",
+      "url": "https://ingeurbe.com/proyecto/centrik-park",
+      "subsidios": "Precio en rango VIS: confirmar",
+      "nota": "Desde 30 m² y $255.900.000.",
       "detectado": "2026-11-22",
       "vigente": false
     },
