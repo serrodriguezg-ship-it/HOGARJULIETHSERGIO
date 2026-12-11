@@ -1,5 +1,5 @@
 {
-  "actualizado": "10/12/2026, 5:33:13 a. m.",
+  "actualizado": "11/12/2026, 1:02:42 a. m.",
   "fuentes": {
     "cesiones": {
       "revisados": 12,
@@ -19,7 +19,7 @@
     },
     "Marval": {
       "revisados": 18,
-      "coincidencias": 2
+      "coincidencias": 1
     },
     "Ingeurbe": {
       "revisados": 18,
@@ -31,12 +31,10 @@
     },
     "Artis Urbano": {
       "revisados": 5,
-      "coincidencias": 1
+      "coincidencias": 0
     }
   },
-  "nuevas": [
-    "auto-marval-soho-one"
-  ],
+  "nuevas": [],
   "items": [
     {
       "id": "auto-marval-soho-one",
@@ -240,22 +238,6 @@
       "detectado": "2026-11-22"
     },
     {
-      "id": "auto-marval-ciudad-la-salle-giverny",
-      "tipo": "nuevo",
-      "nombre": "Ciudad La Salle Giverny",
-      "constructora": "Marval",
-      "zona": "Bogotá",
-      "direccion": "",
-      "area": 30.09,
-      "precio": 188941000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Marval (robot)",
-      "url": "https://proyectos.marval.com.co/ciudad-la-salle-giverny",
-      "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
-      "nota": "VIS. Desde 30.09 m² y $188.941.000.",
-      "detectado": "2026-11-22"
-    },
-    {
       "id": "auto-ingeurbe-vivienda-de-interes-social-en-bogota",
       "tipo": "nuevo",
       "nombre": "Centrik Park",
@@ -384,6 +366,23 @@
       "detectado": "2026-11-22"
     },
     {
+      "id": "auto-marval-ciudad-la-salle-giverny",
+      "tipo": "nuevo",
+      "nombre": "Ciudad La Salle Giverny",
+      "constructora": "Marval",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 30.09,
+      "precio": 188941000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Marval (robot)",
+      "url": "https://proyectos.marval.com.co/ciudad-la-salle-giverny",
+      "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
+      "nota": "VIS. Desde 30.09 m² y $188.941.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
       "id": "auto-artis-urbano-arbore",
       "tipo": "nuevo",
       "nombre": "Arboré",
@@ -397,7 +396,8 @@
       "url": "https://www.artisurbano.com/proyectos/ver/2/arbore",
       "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
       "nota": "VIS. Desde 42.02 m² y $245.000.000.",
-      "detectado": "2026-11-22"
+      "detectado": "2026-11-22",
+      "vigente": false
     },
     {
       "id": "auto-marval-palermo-apartamentos",
