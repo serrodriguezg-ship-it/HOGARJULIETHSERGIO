@@ -1,17 +1,17 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **11/12/2026, 6:47:21 p. m.** (hora de Bogotá).
+Última revisión del robot: **12/12/2026, 9:58:16 a. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
-| cesiones | error | page.goto: Timeout 90000ms exceeded. |
+| cesiones | 12 | 0 |
 | usados | 36 | 0 |
 | nuevos | 36 | 11 |
 | Constructora Bolívar | 4 | 1 |
 | Marval | 18 | 1 |
-| Ingeurbe | 18 | 0 |
+| Ingeurbe | 18 | 3 |
 | Cusezar | 25 | 5 |
-| Artis Urbano | 0 | 0 |
+| Artis Urbano | 5 | 1 |
 
 ## Sin coincidencias nuevas en esta revisión
 
@@ -32,16 +32,16 @@
 | 2026-11-22 | Nuevo | [Alicante hacienda el otoño lagos de torca](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-alicante-hacienda-el-oto%C3%B1o-lagos-de-torca/p) | Bogotá | 44 m² | $251.400.000 | |
 | 2026-11-22 | Nuevo | [Trifonte - Tres Quebradas](https://www.constructorabolivar.com/proyectos-vivienda/bogota/trifonte-tres-quebradas) | Bogotá – Sur Oriente | 47 m² | $204.020.000 | |
 | 2026-11-22 | Nuevo | [Ciudad La Salle Giverny](https://proyectos.marval.com.co/ciudad-la-salle-giverny) | Bogotá | 30.09 m² | $188.941.000 | |
+| 2026-11-22 | Nuevo | [Centrik Park](https://ingeurbe.com/proyecto/vivienda-de-interes-social-en-bogota) | Bogotá | 30 m² | $255.900.000 | |
+| 2026-11-22 | Nuevo | [53 Living: Apartaestudios cerca a la Calle 26, Bogotá](https://ingeurbe.com/proyecto/53-living) | Bogotá | 28 m² | $245.600.000 | |
+| 2026-11-22 | Nuevo | [Centrik Park](https://ingeurbe.com/proyecto/centrik-park) | Bogotá | 30 m² | $255.900.000 | |
 | 2026-11-22 | Nuevo | [Union Bosa](https://cusezar.com/proyectos/con-subsidio/la-union-i) | Bogotá | 48 m² | $231.700.000 | |
 | 2026-11-22 | Nuevo | [La Gratitud I](https://cusezar.com/proyectos/con-subsidio/la-gratitud-i) | Bogotá | 44 m² | $231.000.000 | |
 | 2026-11-22 | Nuevo | [La Union Ii](https://cusezar.com/proyectos/con-subsidio/la-union-ii) | Bogotá | 41 m² | $211.400.000 | |
 | 2026-11-22 | Nuevo | [La Gratitud Iv](https://cusezar.com/proyectos/con-subsidio/la-gratitud-iv) | Bogotá | 44 m² | $231.000.000 | |
 | 2026-11-22 | Nuevo | [La Gratitud Ii](https://cusezar.com/proyectos/con-subsidio/la-gratitud-ii) | Bogotá | 41 m² | $215.300.000 | |
+| 2026-11-22 | Nuevo | [Arboré](https://www.artisurbano.com/proyectos/ver/2/arbore) | Bogotá | 42.02 m² | $245.000.000 | |
 | 2026-12-10 | Nuevo | [Constructora Marval Colombia | Vivienda nueva](https://proyectos.marval.com.co/soho-one) | Bogotá | 35.79 m² | $37.000.000 | ya no aparece |
-| 2026-11-22 | Nuevo | [Centrik Park](https://ingeurbe.com/proyecto/vivienda-de-interes-social-en-bogota) | Bogotá | 30 m² | $255.900.000 | ya no aparece |
-| 2026-11-22 | Nuevo | [53 Living: Apartaestudios cerca a la Calle 26, Bogotá](https://ingeurbe.com/proyecto/53-living) | Bogotá | 28 m² | $245.600.000 | ya no aparece |
-| 2026-11-22 | Nuevo | [Centrik Park](https://ingeurbe.com/proyecto/centrik-park) | Bogotá | 30 m² | $255.900.000 | ya no aparece |
-| 2026-11-22 | Nuevo | [Arboré](https://www.artisurbano.com/proyectos/ver/2/arbore) | Bogotá | 42.02 m² | $245.000.000 | ya no aparece |
 | 2026-12-02 | Nuevo | [Constructora Marval Colombia | Vivienda nueva](https://proyectos.marval.com.co/palermo-apartamentos) | Bogotá | 35.79 m² | $37.000.000 | ya no aparece |
 | 2026-11-26 | Usado | [Apartamento en tibabuyes universal](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-tibabuyes-universal-tu360inmobiliario-dmp877-3/p) | tibabuyes universal | 42.3 m² | $200.000.000 | ya no aparece |
 | 2026-11-22 | Nuevo | [Colina reservado club house](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-colina-reservado-club-house/p) | Bogotá | 36 m² | $246.000.000 | ya no aparece |
