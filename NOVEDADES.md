@@ -1,6 +1,6 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **16/12/2026, 1:05:01 a. m.** (hora de Bogotá).
+Última revisión del robot: **16/12/2026, 12:24:53 p. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
@@ -13,11 +13,7 @@
 | Cusezar | 25 | 5 |
 | Artis Urbano | 5 | 1 |
 
-## Nuevas en esta revisión (1)
-
-| Detectado | Tipo | Anuncio | Zona | Área | Precio | |
-|---|---|---|---|---|---|---|
-| 2026-12-16 | Usado | [Apartamento en compartir](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-compartir-tu360inmobiliario-dgp473-3/p) | compartir | 40 m² | $215.000.000 | |
+## Sin coincidencias nuevas en esta revisión
 
 ## Todas las coincidencias
 
