@@ -1,11 +1,11 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **15/12/2026, 6:39:01 a. m.** (hora de Bogotá).
+Última revisión del robot: **16/12/2026, 1:05:01 a. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
 | cesiones | 12 | 0 |
-| usados | 36 | 0 |
+| usados | 36 | 1 |
 | nuevos | 36 | 11 |
 | Constructora Bolívar | 4 | 1 |
 | Marval | 19 | 1 |
@@ -13,12 +13,17 @@
 | Cusezar | 25 | 5 |
 | Artis Urbano | 5 | 1 |
 
-## Sin coincidencias nuevas en esta revisión
+## Nuevas en esta revisión (1)
+
+| Detectado | Tipo | Anuncio | Zona | Área | Precio | |
+|---|---|---|---|---|---|---|
+| 2026-12-16 | Usado | [Apartamento en compartir](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-compartir-tu360inmobiliario-dgp473-3/p) | compartir | 40 m² | $215.000.000 | |
 
 ## Todas las coincidencias
 
 | Detectado | Tipo | Anuncio | Zona | Área | Precio | |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Usado | [Apartamento en compartir](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-compartir-tu360inmobiliario-dgp473-3/p) | compartir | 40 m² | $215.000.000 | |
 | 2026-12-02 | Nuevo | [Bosa la paz](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-bosa-la-paz/p) | Bogotá | 48.4 m² | $174.000.000 | |
 | 2026-12-02 | Nuevo | [Pomelo hacienda el bosque](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-pomelo-hacienda-el-bosque/p) | Bogotá | 44 m² | $230.700.000 | |
 | 2026-11-22 | Nuevo | [Rosa violeta ciudad rosales](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-rosa-violeta-ciudad-rosales/p) | Bogotá | 41 m² | $231.190.000 | |
