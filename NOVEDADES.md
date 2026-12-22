@@ -1,6 +1,6 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **22/12/2026, 11:01:01 a. m.** (hora de Bogotá).
+Última revisión del robot: **22/12/2026, 4:36:04 p. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
@@ -19,7 +19,7 @@
 
 | Detectado | Tipo | Anuncio | Zona | Área | Precio | |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | Usado | [Apartamento en compartir](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-compartir-tu360inmobiliario-dgp473-3/p) | compartir | 40 m² | $215.000.000 | |
+| 2026-12-16 | Usado | [Apartamento en compartir](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-compartir-tu360inmobiliario-dgp473-3/p) | compartir | 40 m² | $210.000.000 | |
 | 2026-12-02 | Nuevo | [Bosa la paz](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-bosa-la-paz/p) | Bogotá | 48.4 m² | $174.000.000 | |
 | 2026-12-02 | Nuevo | [Pomelo hacienda el bosque](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-pomelo-hacienda-el-bosque/p) | Bogotá | 44 m² | $230.700.000 | |
 | 2026-11-22 | Nuevo | [Rosa violeta ciudad rosales](https://inmobiliariotu360.bancolombia.com/proyecto-de-vivienda-rosa-violeta-ciudad-rosales/p) | Bogotá | 41 m² | $231.190.000 | |
