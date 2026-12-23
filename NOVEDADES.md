@@ -1,17 +1,17 @@
 # Novedades de la búsqueda
 
-Última revisión del robot: **23/12/2026, 6:37:48 a. m.** (hora de Bogotá).
+Última revisión del robot: **23/12/2026, 2:12:03 p. m.** (hora de Bogotá).
 
 | Fuente | Anuncios revisados | Coincidencias |
 |---|---|---|
-| cesiones | 12 | 0 |
+| cesiones | error | page.goto: Timeout 90000ms exceeded. |
 | usados | 36 | 0 |
 | nuevos | 36 | 11 |
 | Constructora Bolívar | 4 | 1 |
 | Marval | 19 | 1 |
-| Ingeurbe | 7 | 0 |
+| Ingeurbe | 18 | 0 |
 | Cusezar | 25 | 5 |
-| Artis Urbano | 5 | 1 |
+| Artis Urbano | 0 | 0 |
 
 ## Sin coincidencias nuevas en esta revisión
 
@@ -37,7 +37,7 @@
 | 2026-11-22 | Nuevo | [La Union Ii](https://cusezar.com/proyectos/con-subsidio/la-union-ii) | Bogotá | 41 m² | $211.400.000 | |
 | 2026-11-22 | Nuevo | [La Gratitud Iv](https://cusezar.com/proyectos/con-subsidio/la-gratitud-iv) | Bogotá | 44 m² | $231.000.000 | |
 | 2026-11-22 | Nuevo | [La Gratitud Ii](https://cusezar.com/proyectos/con-subsidio/la-gratitud-ii) | Bogotá | 41 m² | $215.300.000 | |
-| 2026-11-22 | Nuevo | [Arboré](https://www.artisurbano.com/proyectos/ver/2/arbore) | Bogotá | 42.02 m² | $245.000.000 | |
+| 2026-11-22 | Nuevo | [Arboré](https://www.artisurbano.com/proyectos/ver/2/arbore) | Bogotá | 42.02 m² | $245.000.000 | ya no aparece |
 | 2026-12-16 | Usado | [Apartamento en compartir](https://inmobiliariotu360.bancolombia.com/apartamento-en-venta-en-bogota-dc-compartir-tu360inmobiliario-dgp473-3/p) | compartir | 40 m² | $210.000.000 | ya no aparece |
 | 2026-11-22 | Nuevo | [Centrik Park](https://ingeurbe.com/proyecto/vivienda-de-interes-social-en-bogota) | Bogotá | 30 m² | $255.900.000 | ya no aparece |
 | 2026-11-22 | Nuevo | [53 Living: Apartaestudios cerca a la Calle 26, Bogotá](https://ingeurbe.com/proyecto/53-living) | Bogotá | 28 m² | $245.600.000 | ya no aparece |
