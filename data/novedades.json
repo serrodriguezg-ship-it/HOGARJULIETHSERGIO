@@ -1,9 +1,8 @@
 {
-  "actualizado": "25/12/2026, 2:59:02 p. m.",
+  "actualizado": "25/12/2026, 7:14:16 p. m.",
   "fuentes": {
     "cesiones": {
-      "revisados": 12,
-      "coincidencias": 0
+      "error": "page.goto: Timeout 90000ms exceeded."
     },
     "usados": {
       "revisados": 36,
@@ -23,15 +22,15 @@
     },
     "Ingeurbe": {
       "revisados": 18,
-      "coincidencias": 3
+      "coincidencias": 0
     },
     "Cusezar": {
       "revisados": 25,
       "coincidencias": 5
     },
     "Artis Urbano": {
-      "revisados": 5,
-      "coincidencias": 1
+      "revisados": 0,
+      "coincidencias": 0
     }
   },
   "nuevas": [],
@@ -238,54 +237,6 @@
       "detectado": "2026-11-22"
     },
     {
-      "id": "auto-ingeurbe-vivienda-de-interes-social-en-bogota",
-      "tipo": "nuevo",
-      "nombre": "Centrik Park",
-      "constructora": "Ingeurbe",
-      "zona": "Bogotá",
-      "direccion": "",
-      "area": 30,
-      "precio": 255900000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Ingeurbe (robot)",
-      "url": "https://ingeurbe.com/proyecto/vivienda-de-interes-social-en-bogota",
-      "subsidios": "Precio en rango VIS: confirmar",
-      "nota": "Desde 30 m² y $255.900.000.",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-ingeurbe-53-living",
-      "tipo": "nuevo",
-      "nombre": "53 Living: Apartaestudios cerca a la Calle 26, Bogotá",
-      "constructora": "Ingeurbe",
-      "zona": "Bogotá",
-      "direccion": "",
-      "area": 28,
-      "precio": 245600000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Ingeurbe (robot)",
-      "url": "https://ingeurbe.com/proyecto/53-living",
-      "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
-      "nota": "VIS. Desde 28 m² y $245.600.000.",
-      "detectado": "2026-11-22"
-    },
-    {
-      "id": "auto-ingeurbe-centrik-park",
-      "tipo": "nuevo",
-      "nombre": "Centrik Park",
-      "constructora": "Ingeurbe",
-      "zona": "Bogotá",
-      "direccion": "",
-      "area": 30,
-      "precio": 255900000,
-      "fechaPub": "2026-11-22",
-      "fuente": "Ingeurbe (robot)",
-      "url": "https://ingeurbe.com/proyecto/centrik-park",
-      "subsidios": "Precio en rango VIS: confirmar",
-      "nota": "Desde 30 m² y $255.900.000.",
-      "detectado": "2026-11-22"
-    },
-    {
       "id": "auto-cusezar-la-union-i",
       "tipo": "nuevo",
       "nombre": "Union Bosa",
@@ -366,6 +317,57 @@
       "detectado": "2026-11-22"
     },
     {
+      "id": "auto-ingeurbe-vivienda-de-interes-social-en-bogota",
+      "tipo": "nuevo",
+      "nombre": "Centrik Park",
+      "constructora": "Ingeurbe",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 30,
+      "precio": 255900000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Ingeurbe (robot)",
+      "url": "https://ingeurbe.com/proyecto/vivienda-de-interes-social-en-bogota",
+      "subsidios": "Precio en rango VIS: confirmar",
+      "nota": "Desde 30 m² y $255.900.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
+      "id": "auto-ingeurbe-53-living",
+      "tipo": "nuevo",
+      "nombre": "53 Living: Apartaestudios cerca a la Calle 26, Bogotá",
+      "constructora": "Ingeurbe",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 28,
+      "precio": 245600000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Ingeurbe (robot)",
+      "url": "https://ingeurbe.com/proyecto/53-living",
+      "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
+      "nota": "VIS. Desde 28 m² y $245.600.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
+      "id": "auto-ingeurbe-centrik-park",
+      "tipo": "nuevo",
+      "nombre": "Centrik Park",
+      "constructora": "Ingeurbe",
+      "zona": "Bogotá",
+      "direccion": "",
+      "area": 30,
+      "precio": 255900000,
+      "fechaPub": "2026-11-22",
+      "fuente": "Ingeurbe (robot)",
+      "url": "https://ingeurbe.com/proyecto/centrik-park",
+      "subsidios": "Precio en rango VIS: confirmar",
+      "nota": "Desde 30 m² y $255.900.000.",
+      "detectado": "2026-11-22",
+      "vigente": false
+    },
+    {
       "id": "auto-artis-urbano-arbore",
       "tipo": "nuevo",
       "nombre": "Arboré",
@@ -379,7 +381,8 @@
       "url": "https://www.artisurbano.com/proyectos/ver/2/arbore",
       "subsidios": "Proyecto VIS/VIP: confirmar subsidio distrital y caja",
       "nota": "VIS. Desde 42.02 m² y $245.000.000.",
-      "detectado": "2026-11-22"
+      "detectado": "2026-11-22",
+      "vigente": false
     },
     {
       "id": "auto-tu360-apartamento-en-venta-en-bogota-dc-compartir-tu360inmobiliario-dgp473-3",
